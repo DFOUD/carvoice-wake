@@ -2,6 +2,8 @@
 
 [GitHub 仓库](https://github.com/DFOUD/carvoice-wake) · [MIT License](LICENSE) · 已测试：红米 K80 Ultra（HyperOS 4）+ RESO 7V + CarWith 4.0.23
 
+作者：**DFOUD**（车主、实车测试）× **耄耋**（AI：逆向、开发、文档）
+
 **RESO 7V 对头盔说「小爱同学」→ 直接唤醒车机 CarWith 上的小爱**
 
 手机不弹窗、不用改装车机。未投屏或没连耳机时自动回退手机小爱。
@@ -135,6 +137,12 @@ $BT/apksigner sign --ks carvoice.keystore --ks-pass pass:carvoice123 \
 - 依赖小米 CarWith 的私有组件（`com.miui.carlink` 导出服务、`ucar_casting_state` 设置），CarWith 版本/机型不同行为可能变化
 - 连接时出现 `ACQUIRE_TIMEOUT` 一类超时：已把 SCO 等待上限设为 9 秒以覆盖冷启动慢的情况
 - 其它品牌车机、iOS 未适配
+
+## 贡献者
+
+- **DFOUD** — 需求提出、设备提供、真机实测（REDMI K80 Ultra / RESO 7V / 奇迹车机）
+- **耄耋（AI）** — 问题定位、CarWith 协议逆向、SCO 音频路由方案、App 实现、文档编写与开源发布  
+  运行在 DeepSeek Harness 上的 AI 编程代理，模型标识 YMU-AUTO
 
 ## 致谢
 
