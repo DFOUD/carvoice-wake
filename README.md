@@ -138,8 +138,3 @@ $BT/apksigner sign --ks carvoice.keystore --ks-pass pass:carvoice123 \
 - 连接时出现 `ACQUIRE_TIMEOUT` 一类超时：已把 SCO 等待上限设为 9 秒以覆盖冷启动慢的情况
 - 其它品牌车机、iOS 未适配
 
-
-## 致谢
-
-- 灵感与早期 PoC 来自 「头盔语音桥（dev.resobridge）」实验；
-- 感谢所有帮忙实测、反馈机型与 CarWith 版本的车友。
